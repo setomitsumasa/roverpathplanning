@@ -1,0 +1,86 @@
+{
+  "scale": 10,
+  "output_folder": "pathfinding_results_dijkstra_10",
+  "runs": [
+    {
+      "run_id": "run_01_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [-90, -88],
+      "goal_lonlat": [90, -88],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    },
+    {
+      "run_id": "run_02_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [-86, -88],
+      "goal_lonlat": [90, -86],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    },
+    {
+      "run_id": "run_03_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [-120, -87],
+      "goal_lonlat": [10, -86],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    },
+    {
+      "run_id": "run_04_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [-60, -86],
+      "goal_lonlat": [90, 86],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    },
+    {
+      "run_id": "run_05_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [166, 88],
+      "goal_lonlat": [60, -86],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    },
+    {
+      "run_id": "run_06_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [-125, 85],
+      "goal_lonlat": [90, -89],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    },
+    {
+      "run_id": "run_07_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [16, -88],
+      "goal_lonlat": [90, 86],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    },
+    {
+      "run_id": "run_08_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [-30, -86],
+      "goal_lonlat": [9, 89],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    },
+    {
+      "run_id": "run_09_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [16, 88],
+      "goal_lonlat": [75, 86],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    },
+    {
+      "run_id": "run_10_dijkstra_10",
+      "algorithm": "dijkstra",
+      "start_lonlat": [0, -88],
+      "goal_lonlat": [-70, -87],
+      "num_psra_waypoints": 3,
+      "algorithm_params": {}
+    }
+  ]
+}
