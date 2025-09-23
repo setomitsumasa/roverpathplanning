@@ -2,11 +2,13 @@ import os
 import time
 import pandas as pd
 import json
+import argparse  # 追加
 
 # カスタムモジュールのインポート
 import data_handler
 import pathfinder
 import visualizer
+
 
 def main():
     """
@@ -16,17 +18,28 @@ def main():
     3. 各シナリオのループ実行
     4. 結果の集計と保存
     """
+
+    # argparse で --config を受け取れるようにする
+    parser = argparse.ArgumentParser(description="Lunar Rover Path Planning")
+    parser.add_argument(
+        "--config",
+        type=str,
+        default="config.json",
+        help="使用する設定ファイル (デフォルト: config.json)"
+    )
+    args = parser.parse_args()
+
     script_start_time = time.time()
 
     # 1. 設定ファイルの読み込み
     print("--- 1. 設定ファイルの読み込み ---")
     try:
-        with open('config.json', 'r') as f:
+        with open(args.config, 'r') as f:
             config = json.load(f)
     except FileNotFoundError:
-        print("エラー: config.json が見つかりません。")
+        print(f"エラー: {args.config} が見つかりません。")
         return
-    
+
     output_folder = config['output_folder']
     os.makedirs(output_folder, exist_ok=True)
     print(f"結果は '{output_folder}' フォルダに出力されます。\n")
@@ -73,6 +86,7 @@ def main():
     print(f"集計結果を '{summary_path}' に保存しました。")
     
     print(f"\n=== 全ての処理が完了しました | 総実行時間: {time.time() - script_start_time:.2f} 秒 ===")
+
 
 if __name__ == "__main__":
     main()
