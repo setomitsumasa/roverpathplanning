@@ -1,6 +1,8 @@
 {
   "scale": 10,
   "output_folder": "pathfinding_results_dijkstra_10",
+  "dem_file": "data/LDEM_85S_40M.JP2",
+  "psra_file": "data/PSRA_ver1.csv",
   "runs": [
     {
       "run_id": "run_01_dijkstra_10",

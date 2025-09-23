@@ -12,7 +12,7 @@ def load_and_prepare_data(config):
     scale = config['scale']
     
     # --- DEMデータの読み込み ---
-    jp2_file = "LDEM_85S_40M.JP2"
+    jp2_file = os.path.join("data", "LDEM_85S_40M.JP2")
     if os.path.exists(jp2_file):
         with rasterio.open(jp2_file) as src:
             dem_full = src.read(1).astype(np.float32)
@@ -44,7 +44,7 @@ def load_and_prepare_data(config):
 
     # --- PSRAリストの読み込み ---
     psra_list = []
-    psra_file = 'PSRA_ver1.csv'
+    psra_file = os.path.join("data", "PSRA_ver1.csv")
     if os.path.exists(psra_file):
         try:
             psra_data = pd.read_csv(psra_file)

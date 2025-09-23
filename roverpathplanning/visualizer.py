@@ -36,7 +36,7 @@ def create_and_save_plot(path_results, run_params, config, shared_data):
     fig, ax = plt.subplots(figsize=(13, 13), subplot_kw={'projection': 'polar'})
     
     im = ax.pcolormesh(theta, r_polar, dem, cmap="terrain", shading='auto', vmin=np.nanmin(dem), vmax=np.nanmax(dem))
-
+    
     if psra_list:
         all_psra_pixels = [p['pixel'] for p in psra_list]
         lon_pts, lat_pts = pixels_to_lonlat_path(
